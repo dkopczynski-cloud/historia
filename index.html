@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia Maszyn Liczących: Od Abakusa do AI (Prezentacja)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e2e8f0;
+            color: #1a202c;
+            overflow: hidden; /* Ukryj domyślne przewijanie */
+        }
+        .presentation-container {
+            display: flex;
+            width: 100%;
+            height: 100vh;
+            transition: transform 0.5s ease-in-out;
+        }
+        .slide {
+            flex: 0 0 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .slide h1, .slide h2 {
+            color: #1e40af;
+            font-weight: 700;
+        }
+        .slide h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+        }
+        .slide h2 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+        .slide h3 {
+            font-size: 1.75rem;
+            color: #1a202c;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .slide p, .slide ul {
+            font-size: 1.25rem;
+            line-height: 1.75;
+            max-width: 900px;
+            text-align: left;
+            margin-top: 1rem;
+        }
+        .slide ul {
+            list-style-type: disc;
+            padding-left: 24px;
+        }
+        .slide li {
+            margin-bottom: 12px;
+        }
+        .slide img {
+            max-width: 90%;
+            max-height: 50vh;
+            height: auto;
+            margin: 2rem 0;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin-top: 2rem;
+        }
+        @media (min-width: 768px) {
+            .grid-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        .grid-item {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 1.5rem;
+            background-color: #f7fafc;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        .grid-item h3 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+        }
+        .grid-item img {
+            margin-top: 1.5rem;
+        }
+        .nav-button {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.5);
+            color: #1a202c;
+            border: none;
+            padding: 15px 20px;
+            cursor: pointer;
+            z-index: 100;
+            font-size: 2rem;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+        .nav-button:hover {
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        #prevBtn {
+            left: 20px;
+        }
+        #nextBtn {
+            right: 20px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+<div id="presentation-container" class="presentation-container">
+
+    <!-- Slajd 1: Tytułowy -->
+    <div class="slide">
+        <h1>Historia maszyn liczących</h1>
+        <p class="text-2xl mt-4">Od abakusa do AI</p>
+        <p class="italic text-gray-500 mt-2">Wyczerpująca prezentacja o ewolucji urządzeń obliczeniowych</p>
+        <img class="mt-8 rounded-xl" src="1.jpg" alt="Obrazek symbolizujący ewolucję człowieka w kierunku technologii" title="Ilustracja: Ewolucja człowieka, która prowadzi do używania komputera.">
+    </div>
+
+    <!-- Slajd 2: Narzędzia Prehistoryczne -->
+    <div class="slide">
+        <h2>Początki rachunkowości: Narzędzia prehistoryczne</h2>
+        <p>Potrzeba liczenia towarzyszy ludzkości od tysięcy lat. Zanim powstały pierwsze maszyny, ludzie używali prostych narzędzi, takich jak kości z nacięciami (np. Kość z Ishango) czy gliniane żetony. Były to pierwsze próby zautomatyzowania procesu liczenia i przechowywania informacji liczbowych.</p>
+        <img class="mt-8 rounded-xl" src="2.jpg" alt="Zdjęcie Kości z Ishango" title="Sugerowane zdjęcie: Zdjęcie Kości z Ishango lub glinianych żetonów z Mezopotamii.">
+    </div>
+
+    <!-- Slajd 3: Starożytny abakus -->
+    <div class="slide">
+        <h2>Pierwszy komputer? Abakus</h2>
+        <p><strong>Abakus</strong>, używany już w starożytnym Egipcie, Grecji i Rzymie, jest jednym z najstarszych przyrządów do liczenia. Była to zazwyczaj drewniana deska z rowkami, w których przesuwano kamyki (calculi). Jego nazwa pochodzi od greckiego słowa <i>abax</i>, oznaczającego deskę.</p>
+        <img class="mt-8 rounded-xl" src="3.jpg" alt="Zdjęcie lub rycina starożytnego abakusa rzymskiego" title="Sugerowane zdjęcie: Zdjęcie lub rycina starożytnego abakusa, np. Tablicy z Salaminy lub rzymskiego abakusa.">
+    </div>
+
+    <!-- Slajd 4: Chiński suanpan -->
+    <div class="slide">
+        <h2>Suanpan: Chińskie liczydło</h2>
+        <p>Chińskie liczydło, czyli <strong>suanpan</strong>, to rozwinięcie idei abakusa. Jego charakterystyczna budowa z dwiema oddzielonymi belką sekcjami (2 kulki w górnej, 5 w dolnej) pozwalała na precyzyjne obliczenia w systemie dziesiętnym, a także szesnastkowym, co było kluczowe dla chińskich kupców i urzędników.</p>
+        <img class="mt-8 rounded-xl" src="4.jpg" alt="Zdjęcie tradycyjnego chińskiego suanpanu" title="Sugerowane zdjęcie: Zdjęcie tradycyjnego chińskiego suanpanu.">
+    </div>
+
+    <!-- Slajd 5: Japoński soroban -->
+    <div class="slide">
+        <h2>Soroban: Japońska precyzja</h2>
+        <p>Japoński <strong>soroban</strong> to uproszczona i zmodernizowana wersja suanpanu. Posiada jedną kulkę w górnej części i cztery w dolnej, co uprościło obsługę. W Japonii nadal uczy się rachunków na sorobanie, ponieważ ćwiczenia te wspomagają rozwój koncentracji, pamięci i umiejętności wizualizacji.</p>
+        <img class="mt-8 rounded-xl" src="5.jpg" alt="Zdjęcie japońskiego sorobanu" title="Zdjęcie japońskiego sorobanu w użyciu.">
+    </div>
+    
+    <!-- Slajd 6: Liczydła słowiańskie (przesunięty) -->
+    <div class="slide">
+        <h2>Liczydła w Europie Wschodniej</h2>
+        <p>Liczydła słowiańskie, w tym rosyjskie **szczyoty** i polskie liczydło szkolne, charakteryzują się poziomymi prętami z 10 koralikami każdy. Ich budowa była zoptymalizowana pod kątem handlu i księgowości. Polska wersja, popularna w szkołach, używała różnych kolorów koralików do nauki podstaw matematyki.</p>
+        <img class="mt-8 rounded-xl" src="5a.jpeg" alt="Zdjęcie polskiego liczydła szkolnego" title="Zdjęcie polskiego liczydła szkolnego.">
+    </div>
+
+    <!-- Slajd 7: Ciekawostka o liczydłach (przeniesiony) -->
+    <div class="slide">
+        <h2>Ciekawostka o liczydłach</h2>
+        <p>Na przestrzeni wieków ewoluowały różne odmiany liczydła. Poniższa grafika przedstawia rodowód i powiązania między tymi narzędziami z różnych epok i kultur.</p>
+        <img class="mt-8 rounded-xl" src="6.jpg" alt="Ilustracja rodowodu liczydła" title="Ilustracja: Schemat rodowodu liczydła, pokazujący powiązania między różnymi typami.">
+        <p class="mt-4 text-center">Więcej informacji znajdziesz na stronie: <a href="http://www.purand.pl/pur3/abaq.html" target="_blank" class="text-blue-600 hover:underline font-bold">www.purand.pl/pur3/abaq.html</a></p>
+    </div>
+
+    <!-- Slajd 8: Maszyny mechaniczne (przesunięty) -->
+    <div class="slide">
+        <h2>Pierwsze mechaniczne kalkulatory</h2>
+        <p>W XVII wieku nadeszła era maszyn mechanicznych. **Blaise Pascal** stworzył w 1642 roku **Pascalinę**, pierwszą maszynę liczącą, która potrafiła dodawać i odejmować. Kilkadziesiąt lat później **Gottfried Wilhelm Leibniz** zbudował urządzenie, które dodatkowo mogło mnożyć i dzielić.</p>
+        <img class="mt-8 rounded-xl" src="image_6b1b12.jpg" alt="Zdjęcie maszyny Pascala" title="Zdjęcie Pascaliny Blaise'a Pascala.">
+    </div>
+
+    <!-- Slajd 9: Krosno Jacquarda (przesunięty) -->
+    <div class="slide">
+        <h2>Krosno Jacquarda: Prekursor programowania</h2>
+        <p>W 1801 roku Joseph Marie Jacquard stworzył krosno, które do sterowania wzorem tkanej tkaniny używało **kart dziurkowanych**. Chociaż nie było to urządzenie obliczeniowe, to jego koncepcja programowania za pomocą dziurkowanych nośników danych miała ogromny wpływ na Charlesa Babbage'a i późniejszych twórców komputerów.</p>
+        <img class="mt-8 rounded-xl" src="image_6b83cd.jpg" alt="Zdjęcie krosna Jacquarda z kartami dziurkowanymi" title="Sugerowane zdjęcie: Zdjęcie krosna Jacquarda, w szczególności widoczne karty dziurkowane.">
+    </div>
+
+    <!-- Slajd 10: Charles Babbage i Maszyna Różnicowa (przesunięty) -->
+    <div class="slide">
+        <h2>Charles Babbage i Maszyna Różnicowa</h2>
+        <p><strong>Charles Babbage</strong>, uważany za "ojca komputera", w 1822 roku zaprojektował **Maszynę Różnicową**. Było to mechaniczne urządzenie przeznaczone do automatycznego obliczania tablic matematycznych. Mimo że nigdy nie została w pełni zbudowana w jego czasach, stanowiła przełom w myśleniu o automatyzacji obliczeń.</p>
+        <img class="mt-8 rounded-xl" src="9.gif" alt="Zdjęcie modelu Maszyny Różnicowej Babbage'a" title="Sugerowane zdjęcie: Współczesny, działający model Maszyny Różnicowej Babbage'a.">
+    </div>
+
+    <!-- Slajd 11: Maszyna Analityczna i Ada Lovelace (przesunięty) -->
+    <div class="slide">
+        <h2>Maszyna Analityczna i Pierwsza Programistka</h2>
+        <p>W 1837 roku Babbage poszedł o krok dalej, projektując **Maszynę Analityczną** – pierwszy w historii projekt programowalnego komputera ogólnego przeznaczenia. W tym samym czasie **Ada Lovelace**, matematyczka, opublikowała algorytm dla tej maszyny, dzięki czemu jest powszechnie uznawana za pierwszą programistkę.</p>
+        <div class="grid-container">
+            <img class="rounded-xl" src="10.jpg" alt="Portret Charlesa Babbage'a" title="Portret Charlesa Babbage'a z 1860 roku.">
+            <img class="rounded-xl" src="10b.jpg" alt="Portret Ady Lovelace" title="Portret Ady Lovelace">
+        </div>
+    </div>
+
+    <!-- Slajd 12: Herman Hollerith i karty dziurkowane (przesunięty) -->
+    <div class="slide">
+        <h2>Początki przetwarzania danych: Herman Hollerith</h2>
+        <p>W 1890 roku **Herman Hollerith** opracował maszynę tabulacyjną, która wykorzystywała karty dziurkowane do przetwarzania danych spisu ludności w USA. Dzięki temu proces, który wcześniej zajmował lata, został skrócony do zaledwie kilku tygodni. Jego firma, Tabulating Machine Company, dała początek późniejszemu gigantowi – **IBM**.</p>
+        <img class="mt-8 rounded-xl" src="12.jpg" alt="Zdjęcie maszyny tabulacyjnej Holleritha i karty dziurkowanej" title="Sugerowane zdjęcie: Zdjęcie maszyny tabulacyjnej Holleritha oraz zbliżenie na kartę dziurkowaną.">
+    </div>
+
+    <!-- Slajd 13: Komputery II Wojny Światowej (przesunięty) -->
+    <div class="slide">
+        <h2>Zegar wojny: Komputery II Wojny Światowej</h2>
+        <p>Druga wojna światowa przyspieszyła rozwój maszyn liczących. W Niemczech **Konrad Zuse** stworzył komputery elektromechaniczne (Z3), a w Wielkiej Brytanii powstał **Colossus**, który był używany do łamania niemieckich szyfrów. Były to pierwsze komputery oparte na lampach elektronowych, co czyniło je znacznie szybszymi.</p>
+        <img class="mt-8 rounded-xl" src="13.jpg" alt="Zdjęcie komputera Colossus" title="Sugerowane zdjęcie: Zdjęcie Colossusa Mark II.">
+    </div>
+
+    <!-- Slajd 14: ENIAC - Pierwszy w pełni elektroniczny komputer (przesunięty) -->
+    <div class="slide">
+        <h2>ENIAC: Pierwszy gigant</h2>
+        <p>W 1946 roku zaprezentowano **ENIAC (Electronic Numerical Integrator And Computer)**, pierwszy elektroniczny, programowalny komputer cyfrowy ogólnego przeznaczenia. Zbudowany na Uniwersytecie Pensylwanii, składał się z ponad 17 000 lamp elektronowych, ważył 27 ton i zajmował całą salę. Jego głównym zadaniem było obliczanie tabel balistycznych.</p>
+        <img class="mt-8 rounded-xl" src="14.jpg" alt="Zdjęcie komputera ENIAC" title="Zdjęcie komputera ENIAC z operatorami.">
+    </div>
+
+    <!-- Slajd 15: 1. Generacja komputerów (lampy elektronowe) (przesunięty) -->
+    <div class="slide">
+        <h2>1. Generacja komputerów (1940s-1950s)</h2>
+        <p>Pierwsze komputery, takie jak ENIAC, wykorzystywały **lampy elektronowe** jako główny element logiczny. Były one bardzo duże, drogie, zużywały ogromne ilości energii i często się psuły. Programowanie polegało na ręcznym przełączaniu kabli i przełączników.</p>
+        <img class="mt-8 rounded-xl" src="15.jpg" alt="Zdjęcie lamp elektronowych" title="Sugerowane zdjęcie: Zdjęcie szeregów lamp elektronowych używanych w pierwszych komputerach.">
+    </div>
+
+    <!-- Slajd 16: 2. Generacja komputerów (tranzystory) (przesunięty) -->
+    <div class="slide">
+        <h2>2. Generacja komputerów (1950s-1960s)</h2>
+        <p>W latach 50. XX wieku rewolucyjnym odkryciem stał się **tranzystor**. Zastąpił on lampy elektronowe, co doprowadziło do powstania mniejszych, szybszych, bardziej niezawodnych i energooszczędnych komputerów. W tej generacji pojawiły się też pierwsze języki programowania wysokiego poziomu (FORTRAN, COBOL).</p>
+        <div class="grid-container">
+            <img class="rounded-xl" src="16.jpg" alt="Zdjęcie tranzystora" title="Zdjęcie pojedynczego tranzystora.">
+            <img class="rounded-xl" src="16b.jpg" alt="Zdjęcie komputera ZAM-41" title="Zdjęcie komputera ZAM-41, reprezentującego drugą generację komputerów.">
+        </div>
+    </div>
+
+    <!-- Slajd 17: 3. Generacja komputerów (układy scalone) (przesunięty) -->
+    <div class="slide">
+        <h2>3. Generacja komputerów (1960s-1970s)</h2>
+        <p>Przełom w 1958 roku, jakim było wynalezienie **układu scalonego**, zapoczątkował trzecią generację. Setki, a później tysiące tranzystorów mogły być umieszczone na jednym małym krzemowym chipie. Komputery stały się jeszcze bardziej kompaktowe, tańsze i wydajniejsze.</p>
+        <img class="mt-8 rounded-xl" src="17.jpg" alt="Zdjęcie zbliżenia układu scalonego" title="Sugerowane zdjęcie: Zbliżenie na układ scalony (chip).">
+    </div>
+
+    <!-- Slajd 18: 4. Generacja (mikroprocesory) (przesunięty) -->
+    <div class="slide">
+        <h2>4. Generacja: Narodziny mikroprocesora</h2>
+        <p>W 1971 roku firma Intel stworzyła pierwszy **mikroprocesor**, **Intel 4004** – kompletny procesor na jednym chipie. To był kluczowy moment, który umożliwił drastyczną miniaturyzację i masową produkcję komputerów, otwierając drogę do ery komputerów osobistych.</p>
+        <img class="mt-8 rounded-xl" src="18.jpg" alt="Zdjęcie mikroprocesora Intel 4004" title="Sugerowane zdjęcie: Zdjęcie pierwszego mikroprocesora Intel 4004.">
+    </div>
+
+    <!-- Slajd 19: Komputery osobiste (przesunięty) -->
+    <div class="slide">
+        <h2>Komputer w każdym domu</h2>
+        <p>W latach 70. i 80. XX wieku komputery zaczęły być dostępne dla przeciętnego użytkownika. Pojawiły się kultowe modele, takie jak **Apple I**, **Apple II**, czy **IBM PC**. To one rozpoczęły cyfrową rewolucję, która na zawsze zmieniła sposób, w jaki pracujemy, uczymy się i komunikujemy.</p>
+        <div class="grid-container">
+            <img class="rounded-xl" src="19a.jpg" alt="Komputer Apple I" title="Sugerowane zdjęcie: Komputer Apple I.">
+            <img class="rounded-xl" src="19b.jpg" alt="Komputer IBM PC" title="Sugerowane zdjęcie: Komputer IBM PC.">
+        </div>
+    </div>
+
+    <!-- Slajd 20: Systemy operacyjne - Wprowadzenie (przesunięty) -->
+    <div class="slide">
+        <h2>Systemy Operacyjne: Mózg komputera</h2>
+        <p>System operacyjny (OS) to oprogramowanie, które zarządza wszystkimi zasobami komputera. Jego historia jest nierozerwalnie związana z rozwojem sprzętu, przechodząc od prostych programów zarządzających pojedynczymi zadaniami do złożonych, wielozadaniowych środowisk graficznych.</p>
+        <div class="grid-container">
+            <img class="rounded-xl" src="20a.jpg" alt="Logo systemów operacyjnych" title="Logo Windows, Apple, Android i Linux.">
+            <img class="rounded-xl" src="20b.jpg" alt="Ewolucja logo Apple" title="Ewolucja logo Apple od 1977 roku.">
+        </div>
+    </div>
+
+    <!-- Slajd 21: Systemy wsadowe i Unix (przesunięty) -->
+    <div class="slide">
+        <h2>Od systemów wsadowych do Uniksa</h2>
+        <p>Początkowo komputery działały w trybie wsadowym, przetwarzając zadania jedno po drugim. Przełomem był rozwój **Uniksa** w 1969 roku. Był to system wielozadaniowy i wieloużytkownikowy, który stał się fundamentem dla wielu późniejszych systemów operacyjnych, w tym dla Linuxa i macOS.</p>
+        <img class="mt-8 rounded-xl" src="21.jpg" alt="Zdjęcie terminalu Uniksa z lat 70" title="Zdjęcie wczesnego terminalu Uniksa z linią poleceń.">
+    </div>
+
+    <!-- Slajd 22: MS-DOS i rewolucja PC (przesunięty) -->
+    <div class="slide">
+        <h2>MS-DOS: Rewolucja dla komputerów osobistych</h2>
+        <p>Wraz z pojawieniem się IBM PC w 1981 roku, firma Microsoft wprowadziła system **MS-DOS**. Był to prosty system operacyjny z wierszem poleceń, który stał się standardem na komputerach osobistych. Chociaż jego obsługa była skomplikowana, otworzył drogę do masowej komputeryzacji.</p>
+        <div class="grid-container">
+            <img class="rounded-xl" src="22b.jpg" alt="Zdjęcie komputera IBM PC z MS-DOS" title="Sugerowane zdjęcie: Zrzut ekranu z MS-DOS z charakterystycznym wierszem poleceń (np. C:\>).">
+            <img class="rounded-xl" src="22a.jpg" alt="Zrzut ekranu z MS-DOS z linią poleceń" title="Zrzut ekranu z MS-DOS z linią poleceń.">
+        </div>
+    </div>
+
+    <!-- Slajd 23: Windows i interfejs graficzny (przesunięty) -->
+    <div class="slide">
+        <h2>Interfejs graficzny: Microsoft Windows</h2>
+        <p>W 1985 roku Microsoft zaprezentował **Windows**, czyli graficzną nakładkę na MS-DOS. Prawdziwą popularność zyskał jednak wraz z wersją **Windows 95**, która wprowadziła łatwy w użyciu interfejs, menu Start i pasek zadań. To wydarzenie zdefiniowało erę komputerów domowych i biurowych na wiele lat.</p>
+        <div class="grid-container">
+            <img class="rounded-xl" src="23a.jpg" alt="Zrzut ekranu z wczesnego Windows" title="Sugerowane zdjęcie: Zrzut ekranu z wczesnych wersji Windows.">
+            <img class="rounded-xl" src="23b.jpg" alt="Zrzut ekranu z Windows 95" title="Sugerowane zdjęcie: Zrzut ekranu z systemu Windows 95.">
+        </div>
+    </div>
+
+    <!-- Slajd 24: Open Source i Linux (przesunięty) -->
+    <div class="slide">
+        <h2>Open Source: Linux i rewolucja otwartego oprogramowania</h2>
+        <p>W 1991 roku Linus Torvalds stworzył jądro systemu operacyjnego **Linux**, inspirowane Uniksem. Został on udostępniony na licencji open source, co doprowadziło do powstania wielu darmowych dystrybucji (np. Ubuntu, Fedora). Linux stał się fundamentem dla serwerów, superkomputerów, a także systemu Android.</p>
+        <img class="mt-8 rounded-xl" src="24.jpg" alt="Logo Linuxa" title="Logo Linuxa (pingwin Tux) i różne dystrybucje.">
+    </div>
+
+    <!-- Slajd 25: AI i przyszłość systemów operacyjnych (przesunięty) -->
+    <div class="slide">
+        <h2>AI i systemy operacyjne przyszłości</h2>
+        <p>Sztuczna inteligencja coraz mocniej integruje się z systemami operacyjnymi. Współczesne systemy wykorzystują AI do optymalizacji zasobów, personalizacji interfejsu, a także do tworzenia inteligentnych asystentów. W przyszłości systemy operacyjne będą jeszcze bardziej adaptacyjne i zorientowane na potrzeby użytkownika.</p>
+        <img class="mt-8 rounded-xl" src="25.jpg" alt="Wizja przyszłego systemu operacyjnego" title="Wizja przyszłego systemu operacyjnego z elementami AI.">
+    </div>
+
+    <!-- Slajd 26: Podsumowanie (przesunięty) -->
+    <div class="slide">
+        <h2>Podsumowanie</h2>
+        <p class="mt-4">Historia maszyn liczących to podróż od prostych narzędzi do skomplikowanych systemów, które naśladują ludzką inteligencję. Każdy etap tej ewolucji był napędzany ludzką ciekawością i pragnieniem automatyzacji. Zaczynając od kamyków, przeszliśmy do rewolucji cyfrowej i obecnie wkraczamy w erę inteligencji maszynowej.</p>
+        <img class="mt-8 rounded-xl" src="26.jpg" alt="Zdjęcie symbolizujące ewolucję technologii" title="Sugerowane zdjęcie: Kolaż obrazów symbolizujących ewolucję od abakusa do robotów.">
+    </div>
+
+    <!-- Slajd 27: Zakończenie (przesunięty) -->
+    <div class="slide">
+        <h2>Dziękuję za uwagę</h2>
+        <p class="mt-4">Czy masz jeszcze jakieś pytania dotyczące historii maszyn liczących lub systemów operacyjnych?</p>
+        <img class="mt-8 rounded-xl" src="27.jpg" alt="Zdjęcie z napisem 'Dziękuję'" title="Sugerowane zdjęcie: Grafika z napisem "Dziękuję" lub obraz symbolizujący otwartą przyszłość.">
+    </div>
+
+</div>
+
+<button id="prevBtn" class="nav-button">&lt;</button>
+<button id="nextBtn" class="nav-button">&gt;</button>
+
+<script>
+    const container = document.getElementById('presentation-container');
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+        if (index < 0) {
+            currentSlide = slides.length - 1;
+        } else if (index >= slides.length) {
+            currentSlide = 0;
+        } else {
+            currentSlide = index;
+        }
+        container.style.transform = `translateX(-${currentSlide * 100}vw)`;
+        updateButtons();
+    }
+
+    function updateButtons() {
+        prevBtn.style.display = currentSlide === 0 ? 'none' : 'block';
+        nextBtn.style.display = currentSlide === slides.length - 1 ? 'none' : 'block';
+    }
+
+    prevBtn.addEventListener('click', () => {
+        showSlide(currentSlide - 1);
+    });
+
+    nextBtn.addEventListener('click', () => {
+        showSlide(currentSlide + 1);
+    });
+
+    // Obsługa klawiszy strzałek
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+            showSlide(currentSlide + 1);
+        } else if (e.key === 'ArrowLeft') {
+            showSlide(currentSlide - 1);
+        }
+    });
+
+    // Pokaż pierwszy slajd po załadowaniu
+    window.onload = () => {
+        showSlide(0);
+    };
+
+</script>
+
+</body>
+</html>
